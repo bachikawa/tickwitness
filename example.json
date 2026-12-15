@@ -1,0 +1,30 @@
+[
+  {
+    "databaseId": 101,
+    "workflowDatabaseId": 99,
+    "event": "schedule",
+    "createdAt": "2026-01-01T00:18:00Z",
+    "conclusion": "success"
+  },
+  {
+    "databaseId": 102,
+    "workflowDatabaseId": 99,
+    "event": "schedule",
+    "createdAt": "2026-01-01T00:33:00Z",
+    "conclusion": "failure"
+  },
+  {
+    "databaseId": 103,
+    "workflowDatabaseId": 99,
+    "event": "schedule",
+    "createdAt": "2026-01-01T00:54:00Z",
+    "conclusion": "success"
+  },
+  {
+    "databaseId": 104,
+    "workflowDatabaseId": 99,
+    "event": "workflow_dispatch",
+    "createdAt": "2026-01-01T01:05:00Z",
+    "conclusion": "success"
+  }
+]
